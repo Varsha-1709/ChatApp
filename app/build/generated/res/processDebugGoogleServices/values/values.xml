@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">72561551879</string>
+    <string name="google_api_key" translatable="false">AIzaSyCwotNDJgH56rL4_rzelgFlCjPLfaHaY5Y</string>
+    <string name="google_app_id" translatable="false">1:72561551879:android:54ec6ed52356def57818a2</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCwotNDJgH56rL4_rzelgFlCjPLfaHaY5Y</string>
+    <string name="google_storage_bucket" translatable="false">chatandroidapp-36636.firebasestorage.app</string>
+    <string name="project_id" translatable="false">chatandroidapp-36636</string>
+</resources>

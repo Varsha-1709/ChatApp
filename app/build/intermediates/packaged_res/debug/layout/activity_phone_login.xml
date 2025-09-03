@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="@color/background">
+
+    <!-- Title at the top -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chat App"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/lavender_text_primary"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Country Code Spinner -->
+    <Spinner
+        android:id="@+id/countryCodeSpinner"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Phone number input -->
+    <EditText
+        android:id="@+id/phoneEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter phone number"
+        android:inputType="phone"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/input_background"
+        android:padding="12dp"
+        android:textColorHint="#888888" />
+
+    <!-- Send OTP button -->
+    <Button
+        android:id="@+id/sendOtpButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send OTP"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="@color/lavender_button"
+        android:textColor="#FFFFFF" />
+</LinearLayout>

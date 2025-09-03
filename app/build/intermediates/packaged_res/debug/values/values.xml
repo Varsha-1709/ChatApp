@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F3E5F5</color>
+    <color name="lavender">#E6E6FA</color>
+    <color name="lavender_accent">#D8BFD8</color>
+    <color name="lavender_button">#AB47BC</color>
+    <color name="lavender_light">#F3E8FF</color>
+    <color name="lavender_primary">#B57EDC</color>
+    <color name="lavender_primary_dark">#7A4EA1</color>
+    <color name="lavender_text_primary">#6A1B9A</color>
+    <color name="lavender_text_secondary">#7B6EAA</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">ChatApp</string>
+    <string name="gcm_defaultSenderId" translatable="false">72561551879</string>
+    <string name="google_api_key" translatable="false">AIzaSyCwotNDJgH56rL4_rzelgFlCjPLfaHaY5Y</string>
+    <string name="google_app_id" translatable="false">1:72561551879:android:54ec6ed52356def57818a2</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCwotNDJgH56rL4_rzelgFlCjPLfaHaY5Y</string>
+    <string name="google_storage_bucket" translatable="false">chatandroidapp-36636.firebasestorage.app</string>
+    <string name="project_id" translatable="false">chatandroidapp-36636</string>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        
+    </style>
+</resources>
